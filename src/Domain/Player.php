@@ -13,4 +13,9 @@ class Player
   {
     return $this->hand;
   }
+
+  public static function createPlayerHand(int $number): Player
+  {
+    return new self(Hand::fromNumber($number));
+  }
 }
