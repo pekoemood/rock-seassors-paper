@@ -1,5 +1,5 @@
 {
-    "name": "RSP",
+    "name": "shio/rps",
     "type": "project",
     "autoload": {
         "psr-4": {
